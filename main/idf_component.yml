@@ -1,0 +1,15 @@
+dependencies:
+  idf:
+    version: ">=6.0.0"
+  
+  # Biblioteca gráfica LVGL (v9 é o padrão suportado pelo esp_lvgl_port atual)
+  lvgl/lvgl: "^9.2.0"
+  
+  # Camada oficial da Espressif para gerenciar tasks, timers e DMA do LVGL
+  espressif/esp_lvgl_port: "^2.4.0"
+  
+  # Driver oficial do controlador de display ILI9341 (esp_lcd)
+  espressif/esp_lcd_ili9341: "^2.0.0"
+  
+  # Driver do controlador resistivo XPT2046 compatível com esp_lcd_touch
+  atanisoft/esp_lcd_touch_xpt2046: "^1.0.6"
